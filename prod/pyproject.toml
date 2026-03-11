@@ -1,0 +1,26 @@
+[project]
+name = "prod"
+version = "0.1.0"
+description = ""
+authors = [
+    {name = "AlekseiKolpakov",email = "CepackeP-03@yandex.ru"}
+]
+requires-python = ">=3.10"
+dependencies = [
+    "asgiref (==3.11.1)",
+    "django (==4.2)",
+    "django-debug-toolbar (==4.0.0)",
+    "django-filter (==22.1)",
+    "djangorestframework (==3.14.0)",
+    "gunicorn (==25.1.0)",
+    "pillow (==9.4.0)",
+    "pytz (==2022.7.1)",
+    "sqlparse (==0.5.5)",
+    "tzdata (==2025.3)",
+    "setuptools (==82.0.1)"
+]
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
